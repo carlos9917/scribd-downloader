@@ -1,3 +1,4 @@
-BeautifulSoup4
+beautifulsoup4
 requests
 img2pdf
+playwright
